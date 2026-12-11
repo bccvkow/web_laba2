@@ -1,0 +1,59 @@
+.dynamic-img {
+  display: block;
+  width: 800px; /* 800px when size is morre 1200px */
+  height: auto;
+  margin: 20px auto;
+  float: none;
+}
+
+@media (max-width: 1200px) { /*if w < 1200px, then */
+  .dynamic-img {
+    width: 600px;
+  }
+}
+
+@media (max-width: 800px) {/*if w < 800px, then */
+  .dynamic-img {
+    width: 400px;
+  }
+}
+
+
+
+.task-table {
+  margin: 30px auto;
+  border-collapse:collapse;
+  width: 500px;
+  color: #090808;
+  font-family: "Times New Roman", serif;
+  border: 2px solid #e02e21;;
+}
+
+.task-table th,
+.task-table td {
+  padding: 5px 10px;
+  text-align: center;
+}
+
+.task-table thead tr {
+  background-color: #e02e21;
+  color: #f9f4f4;
+  font-size: 20px;
+}
+
+
+.task-table tbody td:first-child{
+    text-align: left;
+}
+.task-table tbody tr:nth-child(odd) {
+  background-color: #fdf3dc;
+}
+
+.task-table tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+
+.task-table tbody tr:hover {
+  background-color: #a7f1f6;
+}
